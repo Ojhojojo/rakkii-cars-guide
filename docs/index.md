@@ -7,6 +7,9 @@ hero:
   tagline: Short, step-by-step guides. Pick your role and start with your day.
   actions:
     - theme: brand
+      text: Workflow, Roles & Defaults
+      link: /walkthrough
+    - theme: alt
       text: New here? Start here
       link: /start/getting-started
     - theme: alt
