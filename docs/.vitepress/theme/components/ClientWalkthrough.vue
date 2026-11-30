@@ -145,7 +145,7 @@ const ROLES: RoleMeta[] = [
     sidebar:
       'Sales: My pipeline, My commission, Monitoring, Agent fees, Insurance. Workshop: Shop board, + New job, Customer activity, Calendar, Job history, Customers, Forms.',
     canDo: [
-      'Create jobs (auto-assigned to themselves across every channel) and manage their own inquiries and estimates',
+      'Create jobs in Ops (auto-assigned to themselves across every channel, including Website; anonymous bookings from the public website start unassigned) and manage their own inquiries and estimates',
       'Add unpriced needed parts on Estimate & Canvass (+ Add part for canvass) and send to Partsman / Purchaser',
       'View supplier quotes on Canvass and Unit cost on Estimate read-only (Owner-locked rule to base customer sell prices on cost)',
       'Post customer billing statements, upload customer payment proofs for Owner/GM confirmation, request outside agent fee payouts, and release own paid jobs once QC & Parts pass'
@@ -292,7 +292,7 @@ const STAGES: WorkflowStage[] = [
     summary: 'Customer and vehicle are logged; Sales Advisor is automatically assigned on every channel.',
     whatHappens: [
       'Sales Advisor (or GM/Owner) opens + New job and picks Private, Insurance, Corporate, Government, or Bidding.',
-      'Sales Advisor is auto-assigned as advisor & commission owner (even for Website channel) and can attach an outside referral agent.',
+      'When a Sales Advisor creates a job in Ops, they are auto-assigned across every channel (including Website) as advisor & commission owner and can attach an outside referral agent; anonymous bookings from the public website start unassigned.',
       'If parts need sourcing, ticking Needs parts canvass opens the Canvass and Parts buy tabs immediately.'
     ],
     gates: ['Insurance jobs require selecting an Insurer before creation.'],
@@ -389,7 +389,7 @@ const STAGES: WorkflowStage[] = [
     whatHappens: [
       'Technician or Job Controller uploads the 4 required QC photos (Front, Rear, Left, Right).',
       'Job Controller (or GM / Owner) inspects the vehicle and either flags QC rework (Back to shop with reason) or clicks Approve QC.',
-      'Approving QC moves the job to Ready for pickup, hides any prior rework alert, and emails the customer a direct zero-login link to their billing statement & pickup authorization letter.'
+      'Approving QC moves the job to Ready for pickup, hides any prior rework alert, and emails the customer a direct zero-login /pay link with their pickup authorization letter (and printable billing statement once posted).'
     ],
     gates: [
       'Hard gate: 4 QC photos uploaded.',
@@ -483,7 +483,7 @@ const DEFAULT_SETTINGS: DefaultSettingItem[] = [
     id: 'estimate_fee',
     group: '1. Job Start & Document Gates',
     name: 'Estimate fee & Insurance applicability',
-    whatItDoes: 'Fee charged when issuing an estimate (set ₱0 to turn off). Fleet/Corporate/Gov/Blanket PO are always exempt.',
+    whatItDoes: 'Fee charged when issuing an estimate (set ₱0 to turn off). Fleet, Corporate, Government, Bidding, and Blanket PO jobs are always exempt.',
     recommended: '₱700 · Applies to Insurance: On'
   },
 
@@ -550,8 +550,8 @@ const DEFAULT_SETTINGS: DefaultSettingItem[] = [
     id: 'down_payment',
     group: '3. Billing, Deposits & Payment',
     name: 'Default Down payment % & blocking rule',
-    whatItDoes: 'Suggested deposit percent on estimates (Private / Corporate / Gov / Bidding).',
-    recommended: '50% suggested · Non-blocking (advisory)'
+    whatItDoes: 'Deposit percent and blocking rule (None / Warn / Block before starting work) per non-insurance nature (Private, Corporate, Government, Bidding). Insurance jobs are always exempt.',
+    recommended: '50% · Non-blocking (advisory) — can switch to Warn or Block'
   },
   {
     id: 'payment_terms_transmittal',
@@ -582,7 +582,7 @@ const DEFAULT_SETTINGS: DefaultSettingItem[] = [
     id: 'staff_commission',
     group: '4. Margin, Commissions & Outside Agent Fees',
     name: 'In-house Staff Commission rate & approval',
-    whatItDoes: 'Paid to Commission goes to staff once customer pays in full (every channel earns unless excluded).',
+    whatItDoes: 'Paid to the staff member selected in “Commission goes to” once the customer pays in full (every channel earns unless excluded).',
     recommended: 'On · 5% on customer paid · Approval step: Off'
   },
   {
