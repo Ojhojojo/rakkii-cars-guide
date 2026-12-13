@@ -2,56 +2,46 @@
 layout: home
 
 hero:
-  name: Rakkii Cars User Guide
-  text: Run the shop in Rakkii Ops
-  tagline: Short, step-by-step guides. Pick your role and start with your day.
+  name: Rakkii Cars Guide
+  text: Watch. Click. Done.
+  tagline: Six short video walkthroughs with 1-minute checklists for every role in the shop.
   actions:
     - theme: brand
-      text: Workflow, Roles & Defaults
-      link: /walkthrough
+      text: Start with Video 1 →
+      link: /guides/overview
     - theme: alt
-      text: New here? Start here
-      link: /start/getting-started
-    - theme: alt
-      text: What's new
-      link: /whats-new
+      text: Sign In & Clock In (Phone)
+      link: /guides/daily-essentials
 
 features:
-  - title: 🔧 Technician
-    details: Clock in, open your jobs, tick the bay checklist, send the car to QC and take the four QC photos.
-    link: /technician/
-    linkText: Your day in the bay
-  - title: 🤝 Sales agent
-    details: Log inquiries, follow up on time, ask the desk to price parts, and check your commission.
-    link: /sales/
-    linkText: Your day in sales
-  - title: 🧰 Owner / desk
-    details: Open a job, quote it, start work, bill, collect and release the car. Then the money, people and settings.
-    link: /desk/
-    linkText: Your day at the desk
+  - title: 1. How a Car Moves (2:30)
+    details: End-to-end tour from car arrival and estimate to canvass, repair, QC, release, and commission.
+    link: /guides/overview
+    linkText: Watch Overview
+  - title: 2. Sign In & Clock In (1:18)
+    details: All staff on mobile — set your password, check your dashboard, clock in, view payslips, and open files.
+    link: /guides/daily-essentials
+    linkText: Watch Mobile Guide
+  - title: 3. Sales Advisor (1:40)
+    details: Create jobs from Cars in shop, build estimates, apply insurance LOAs, bill customers, and track commission.
+    link: /guides/sales
+    linkText: Watch Sales Guide
+  - title: 4. Purchaser / Partsman (1:23)
+    details: Price parts in Canvass, use shop stock, save suppliers with Net 30 terms, and request parts payments.
+    link: /guides/purchaser
+    linkText: Watch Purchaser Guide
+  - title: 5. Workshop Team (1:48)
+    details: Gatekeeper check-in, technician 4-photo QC upload, Job Controller assignments, contractors, and release.
+    link: /guides/workshop
+    linkText: Watch Workshop Guide
+  - title: 6. Owner & GM (1:29)
+    details: Your three daily approvals, Pay-tab Job rules strip, storage presets, and contractor bond settings.
+    link: /guides/owner-gm
+    linkText: Watch Owner / GM Guide
 ---
 
-## Three things to know first
+## Quick Rules
 
-1. **The app tells you what to do next.** Every job has a blue **next-step button** at the top (for example **Save quote →** or **Release car →**). Press it and the app takes you to the right place.
-2. **Follow the names, not the colours.** This guide uses the exact words on the buttons and tabs, in **bold**. The look of the app may change; the names stay.
-3. **If a button is grey, the app says why.** Read the line next to it. It names the missing step, for example "Save quote is off: add a work line first."
-
-## One job, start to finish
-
-The path almost every job takes:
-
-`Booked` → `Quoted` → `Under repair` → `Quality check` → `Ready for pickup` → `Released` → `Done`
-
-The desk guide walks through it in [8 short steps](/desk/job/01-open-a-job). Insurance and corporate jobs add a step or two. See [Insurance jobs](/desk/insurance-jobs) and [Corporate & government jobs](/desk/corporate-jobs).
-
-## Practising
-
-Practise on the integration app with made-up customers and plates only:
-
-- Staff app (Rakkii Ops): `https://rakkii-ops-int.web.app`
-- Customer Portal: `https://rakkii-web-int.web.app`
-
-::: tip Can't find something?
-Use the search box at the top of this guide (press <kbd>/</kbd>), browse [Features by hub & menu](/features) for every Ops screen, or look in [Reference](/reference/statuses) for the detailed rules.
-:::
+1. **Follow the blue action button** at the top of any job — the app always shows whose turn it is next.
+2. **Use your own email & password** to sign in. If your invite link expires, tap **Forgot password**.
+3. **Need a quick lookup?** Press <kbd>/</kbd> to search any button or workflow across these 6 short guides.
